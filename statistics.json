@@ -1,0 +1,35 @@
+{
+  "frames": 111,
+  "layout_regions": 2155,
+  "units": 1634,
+  "marked_groups": 474,
+  "gap_signs": 94,
+  "annotation_rows": 133,
+  "physical_units": 1633,
+  "additional_lines": 1,
+  "additional_units": {
+    "110L04": "colophon-heading"
+  },
+  "reading_frames": 104,
+  "reading_units": 1634,
+  "physical_volumes": [
+    [
+      2,
+      35
+    ],
+    [
+      36,
+      77
+    ],
+    [
+      78,
+      111
+    ]
+  ],
+  "margin_regions": 146,
+  "margin_sides": 97,
+  "margin_frames": 64,
+  "split_columns": 12,
+  "small_text_spans": 1569,
+  "paired_spans": 1294
+}

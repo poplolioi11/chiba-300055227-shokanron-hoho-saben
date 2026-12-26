@@ -1,0 +1,53 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "title": "《傷寒論方法瑣辨》（岡田省吾，嘉永二年，千葉大學附屬圖書館亥鼻分館，國書 300055227） / Shōkanron hōhō saben — Okada Shōgo’s Commentary on the Treatise on Cold Damage (1849, Chiba University)",
+  "url": "https://github.com/poplolioi11/chiba-300055227-shokanron-hoho-saben/releases/tag/v0.1.0",
+  "version": "0.1.0",
+  "date-released": "2026-12-27",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "東亞醫學",
+    "East Asian medicine",
+    "江戶時代",
+    "Edo period",
+    "漢方醫學",
+    "Kampo medicine",
+    "傷寒論",
+    "Treatise on Cold Damage",
+    "張仲景",
+    "Zhang Zhongjing",
+    "吉益南涯",
+    "Yoshimasu Nangai",
+    "岡田省吾",
+    "Okada Shōgo",
+    "醫學教育史",
+    "History of medical education",
+    "漢文訓讀",
+    "Kanbun kundoku",
+    "日語片假名",
+    "Katakana",
+    "古籍校勘",
+    "Textual criticism",
+    "眉批",
+    "Marginalia",
+    "醫學術語",
+    "Medical terminology",
+    "數位人文",
+    "Digital humanities"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300055227-shokanron-hoho-saben",
+  "license": "CC-BY-4.0"
+}
