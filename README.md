@@ -2,13 +2,13 @@
 
 《傷寒論方法瑣辨》是江戶時代醫家岡田省吾解讀《傷寒論》的著作。千葉大學亥鼻分館藏本共三冊，館目繫年嘉永二年（1849）。卷首例言說明吉益南涯一門如何安排篇次和註文。正文以漢文引句配合漢字、片假名雙行小註，另在書眉列出可相互參看的文字。可據此研究醫學經典在日本的傳授、引文異同和讀法。
 
-三冊 111 幅均可定位原圖，提供逐欄本、閱讀本、TXT、JSON、TSV、TEI XML 與 PDF。AI 初錄，尚未逐欄回圖覆核。疑讀另標，未經人工全文校訂。
+三冊 111 幅均可定位原圖，提供逐欄本、閱讀本、TXT、JSON、TSV、TEI XML 與 PDF。兩份獨立 AI 讀稿經逐欄回圖裁定，附校訂紀錄。疑讀另標，未經人工全文校訂。
 
 Okada Shōgo’s Shōkanron hōhō saben is an Edo-period commentary on the Treatise on Cold Damage. Chiba University holds three volumes catalogued to 1849. The opening notes explain the arrangement of the text in the teaching tradition of Yoshimasu Nangai. Paired lines of Japanese commentary and notes in the upper margins accompany the Classical Chinese passages. These layers document how readers in Japan studied, cited and compared a medical classic.
 
-All 111 frames link to their images. The release includes column and reading editions in TXT, JSON, TSV, TEI XML and PDF. Initial AI transcription, pending image review. Doubtful readings are marked. No full human collation.
+All 111 frames link to their images. The release includes column and reading editions in TXT, JSON, TSV, TEI XML and PDF. Two independent AI readings checked against the image, with a decision log. Doubtful readings are marked. No full human collation.
 
-**v0.1.0** · [本版下載](https://github.com/poplolioi11/chiba-300055227-shokanron-hoho-saben/releases/tag/v0.1.0) · [書誌](https://kokusho.nijl.ac.jp/biblio/300055227) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300055227/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300055227-shokanron-hoho-saben)
+**v0.2.0** · [本版下載](https://github.com/poplolioi11/chiba-300055227-shokanron-hoho-saben/releases/tag/v0.2.0) · [書誌](https://kokusho.nijl.ac.jp/biblio/300055227) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300055227/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300055227-shokanron-hoho-saben)
 
 ## 閱讀與查證 · Reading and verification
 
@@ -43,20 +43,20 @@ The 146 upper-margin regions are indexed separately by margin_id in regions.tsv.
 
 - [版面索引](regions.tsv) 列各幅的圖像區域。x、y 自左上起算，w、h 為寬及高，按 view_width、view_height 與原圖尺寸的比例換算。observed_index 為獨立版面觀察順序。邊界是估計值。
 - The region index gives estimated rectangles in pixels on scaled views. It does not supply individual character coordinates.
-- [small-text.tsv](small-text.tsv) 列 1569 段小字及訓讀標記。start、end 以逐欄原字串 Unicode 碼位從零起算，含括號，終點不含。depth 1 為最外層，2 為其內的註記。欄內位置與讀序不推定為單字座標。
+- [small-text.tsv](small-text.tsv) 列 1570 段小字及訓讀標記。start、end 以逐欄原字串 Unicode 碼位從零起算，含括號，終點不含。depth 1 為最外層，2 為其內的註記。欄內位置與讀序不推定為單字座標。
 - Small-text offsets include the brackets and count Unicode code points from zero with an exclusive end. Nested notes have greater depth. Column positions do not specify individual glyph coordinates.
 
 ## 檔案與限制 · Files and limitations
 
 - [book.json](book.json) 與 [columns.tsv](columns.tsv) 保存逐欄文字。[book.tei.xml](book.tei.xml) 以 pb 標幅、ab 標欄或項目、hi 標小字、unclear 標暫讀、gap 標未辨。XML 已解析及核對字串，未作專門 TEI schema 認證。
-- [uncertainty.tsv](uncertainty.tsv) 索引 474 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 133 則逐幅說明，兩表可重疊，不可相加為錯字數。
+- [uncertainty.tsv](uncertainty.tsv) 索引 323 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 269 則逐幅說明，兩表可重疊，不可相加為錯字數。
 - [frames.tsv](frames.tsv) links each IIIF canvas and the source image used for review. SHA-256 values describe those image bytes. [statistics.json](statistics.json) counts marked spans and notes separately.
-- 初錄版尚無覆核訂正表。 This initial edition has no review log.
+- [changes.json](changes.json) 列逐題處理與圖像定位，含保留及待核。對讀[初錄版](https://github.com/poplolioi11/chiba-300055227-shokanron-hoho-saben/tree/v0.1.0)。 The review log records editorial decisions, including unchanged and unresolved readings.
 - JSON and TSV retain the marked columns. TEI XML was parsed and checked against them without a formal TEI schema validation. The uncertainty index counts marked spans from offset zero within each column. Frame notes may overlap with those spans. Neither count measures errors.
 
 ## Methods
 
-<p>AI 依影像逐幅初錄。按影像順序記錄書口、直欄、雙行小註及書眉，保留原書可辨句讀、訓點、片假名和異寫。書眉另作區域標記，不串入正文。透印不重錄。</p><p>Initial AI transcription from the images. The transcription follows the scans and records columns, paired annotations, marginal notes and printed leaf identifiers. Legible punctuation, reading marks, katakana and variant forms are retained. Upper margins are located separately from the main text. Show-through is excluded.</p>
+<p>兩份獨立 AI 讀稿分開封存，逐幅對照原圖，保留校記與疑讀。按影像順序記錄書口、直欄、雙行小註及書眉，保留原書可辨句讀、訓點、片假名和異寫。書眉另作區域標記，不串入正文。透印不重錄。</p><p>Two independent AI readings were checked against the scans. Decisions and uncertainties are recorded. The transcription follows the scans and records columns, paired annotations, marginal notes and printed leaf identifiers. Legible punctuation, reading marks, katakana and variant forms are retained. Upper margins are located separately from the main text. Show-through is excluded.</p>
 
 ## Notes
 
@@ -66,6 +66,6 @@ The 146 upper-margin regions are indexed separately by margin_id in regions.tsv.
 
 ## 引用和訂正 · Citation and corrections
 
-曲宸宇（Chen-Yu Chu，GitHub [poplolioi11](https://github.com/poplolioi11)）整理。Chu, Chen-Yu (2026). *《傷寒論方法瑣辨》（岡田省吾，嘉永二年，千葉大學附屬圖書館亥鼻分館，國書 300055227） / Shōkanron hōhō saben — Okada Shōgo’s Commentary on the Treatise on Cold Damage (1849, Chiba University)*. v0.1.0. GitHub. https://github.com/poplolioi11/chiba-300055227-shokanron-hoho-saben/releases/tag/v0.1.0
+曲宸宇（Chen-Yu Chu，GitHub [poplolioi11](https://github.com/poplolioi11)）整理。Chu, Chen-Yu (2026). *《傷寒論方法瑣辨》（岡田省吾，嘉永二年，千葉大學附屬圖書館亥鼻分館，國書 300055227） / Shōkanron hōhō saben — Okada Shōgo’s Commentary on the Treatise on Cold Damage (1849, Chiba University)*. v0.2.0. GitHub. https://github.com/poplolioi11/chiba-300055227-shokanron-hoho-saben/releases/tag/v0.2.0
 
 請透過 [GitHub Issues](https://github.com/poplolioi11/chiba-300055227-shokanron-hoho-saben/issues) 提供版本、幅欄、現讀、建議讀法與原圖依據。Use the version URL and column ID to report a correction. See [rights](LICENSE.md).
